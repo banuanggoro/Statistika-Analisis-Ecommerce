@@ -1,0 +1,122 @@
+======================================================================
+1. DESKRIPTIF
+======================================================================
+Responden masuk: 91; bukan mahasiswa Teknik (dikeluarkan): 1; dianalisis: n = 90
+
+prodi:
+  Informatika: 40 (44.4%)
+  Teknik Industri: 10 (11.1%)
+  Teknik Kimia: 9 (10.0%)
+  Teknik Sipil: 8 (8.9%)
+  Teknik Elektro: 7 (7.8%)
+  Statistika: 7 (7.8%)
+  Teknik Mesin: 5 (5.6%)
+  Teknik Metalurgi: 4 (4.4%)
+
+angkatan:
+  2026: 86 (95.6%)
+  2025: 3 (3.3%)
+  2024: 1 (1.1%)
+
+ecommerce:
+  Shopee: 58 (64.4%)
+  TikTok Shop: 20 (22.2%)
+  Tokopedia: 10 (11.1%)
+  Lazada: 2 (2.2%)
+
+Skor rata-rata variabel (skala 1-5):
+  X1 Harga: M = 3,77; SD = 0,65 (tinggi)
+  X2 Ulasan produk: M = 4,21; SD = 0,73 (sangat tinggi)
+  X3 Gratis ongkir: M = 4,27; SD = 0,68 (sangat tinggi)
+  Y Keputusan pembelian: M = 4,02; SD = 0,54 (tinggi)
+
+Rata-rata per item:
+  X1_1: M = 3,68; SD = 0,78
+  X1_2: M = 3,87; SD = 0,71
+  X2_1: M = 4,21; SD = 0,84
+  X2_2: M = 4,21; SD = 0,79
+  X3_1: M = 4,23; SD = 0,84
+  X3_2: M = 4,30; SD = 0,76
+  Y_1: M = 4,21; SD = 0,68
+  Y_2: M = 3,98; SD = 0,78
+  Y_3: M = 3,88; SD = 0,73
+
+======================================================================
+2. UJI VALIDITAS DAN RELIABILITAS
+======================================================================
+r tabel (n = 90, db = 88, alfa = 0,05, dua sisi) = 0,207
+r hitung = korelasi Pearson item dengan skor total variabelnya.
+r terkoreksi = korelasi item dengan skor item lain pada variabel yang sama.
+
+  X1_1: r = 0,883; p < 0,001; r terkoreksi = 0,515 -> valid
+  X1_2: r = 0,857; p < 0,001; r terkoreksi = 0,515 -> valid
+  X2_1: r = 0,909; p < 0,001; r terkoreksi = 0,628 -> valid
+  X2_2: r = 0,895; p < 0,001; r terkoreksi = 0,628 -> valid
+  X3_1: r = 0,869; p < 0,001; r terkoreksi = 0,457 -> valid
+  X3_2: r = 0,837; p < 0,001; r terkoreksi = 0,457 -> valid
+  Y_1: r = 0,647; p < 0,001; r terkoreksi = 0,282 -> valid
+  Y_2: r = 0,774; p < 0,001; r terkoreksi = 0,415 -> valid
+  Y_3: r = 0,772; p < 0,001; r terkoreksi = 0,445 -> valid
+
+Reliabilitas (Cronbach's Alpha):
+  X1 Harga (2 item): alpha = 0,678 -> cukup (>= 0,6); r antar-item = 0,515; Spearman-Brown = 0,680
+  X2 Ulasan produk (2 item): alpha = 0,771 -> reliabel; r antar-item = 0,628; Spearman-Brown = 0,772
+  X3 Gratis ongkir (2 item): alpha = 0,625 -> cukup (>= 0,6); r antar-item = 0,457; Spearman-Brown = 0,627
+  Y Keputusan pembelian (3 item): alpha = 0,568 -> kurang reliabel
+  Seluruh 9 item: alpha = 0,771
+
+======================================================================
+3. KUALITAS DATA
+======================================================================
+Responden dengan pola jawaban identik: 11 baris
+Responden yang menjawab semua item sama (straight-lining): 6
+Angkatan 2026 = 86 dari 90 responden (95.6%) -> sampel condong ke satu angkatan
+Informatika = 40 dari 90 responden (44.4%) -> sampel condong ke satu prodi
+
+======================================================================
+4. REGRESI LINEAR BERGANDA
+======================================================================
+Uji F (simultan): F(3, 86) = 9,00; p < 0,001
+R2 = 0,239; R2 adj. = 0,212; RMSE = 0,464
+
+Variabel               B      SE     t       p        95% CI            Beta
+Konstanta              1,974   0,405    4,88  < 0,001  [1,170; 2,778]  
+Harga (X1)             0,114   0,084    1,35    0,180  [-0,054; 0,281]  0,137
+Ulasan produk (X2)     0,167   0,076    2,21    0,029  [0,017; 0,318]  0,230
+Gratis ongkir (X3)     0,214   0,085    2,51    0,014  [0,045; 0,384]  0,272
+
+Persamaan: Y = 1,974 + 0,114*X1 + 0,167*X2 + 0,214*X3
+
+======================================================================
+5. UJI ASUMSI KLASIK
+======================================================================
+Normalitas residual (Shapiro-Wilk): W = 0,975; p 0,074 -> terpenuhi
+Heteroskedastisitas (Breusch-Pagan): BP(3) = 2,008; p 0,571 -> terpenuhi
+Autokorelasi (Breusch-Godfrey, orde 1): LM(1) = 0,001; p 0,973 -> terpenuhi  (Durbin-Watson = 1,968)
+Spesifikasi model (RESET): F(2, 84) = 4,141; p 0,019 -> TIDAK terpenuhi
+Multikolinearitas (VIF):
+  X1: VIF = 1,166
+  X2: VIF = 1,215
+  X3: VIF = 1,321
+  -> terpenuhi (semua VIF < 10)
+
+Outlier: |residual terstudentisasi| > 3 = 0 data; Cook's D > 4/n = 4 data; maks Cook's D = 0,149
+
+Matriks korelasi Pearson (skor variabel):
+       X1     X2     X3      Y
+X1  1.000  0.239  0.364  0.291
+X2  0.239  1.000  0.409  0.374
+X3  0.364  0.409  1.000  0.416
+Y   0.291  0.374  0.416  1.000
+
+======================================================================
+6. UJI KETAHANAN HASIL
+======================================================================
+Tanpa 6 responden straight-lining (n = 84): R2 = 0,111
+  Harga (X1): B = 0,034; p 0,698
+  Ulasan produk (X2): B = 0,118; p 0,123
+  Gratis ongkir (X3): B = 0,166; p 0,057
+Dengan Y hanya dari Y_1 dan Y_2 (tanpa Y_3): R2 = 0,294
+  Harga (X1): B = 0,215; p 0,015
+  Ulasan produk (X2): B = 0,200; p 0,012
+  Gratis ongkir (X3): B = 0,190; p 0,033
