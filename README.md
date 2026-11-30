@@ -150,6 +150,6 @@ Angka yang harus sama dengan tabel di atas: n = 90, F(3, 86) = 9,00, R² = 0,239
 | [Jamiatul Khaer]  | [3337260151] |
 | [Rohmatul Adawiyah] | [3337260040] |
 | [Widia Ningsih] | [3337260026] |
-| [isi] | [isi] |
+
 
 Dosen pengampu: Ferdian Bangkit Wijaya, S.Stat., M.Si. dan Miftahus Sholihin, M.Si.
